@@ -10,6 +10,9 @@ Wyverns are two-winged, two-legged dragons. Elixir-wise, these creatures are con
 
 ## Functions
 
+### new/2
+Takes two wyverns, returns a new wyvern. Passes most of the work to Dna.new()
+
 ### pair/2
 This takes two wyverns, one male and one female, and returns a clutch.
 
