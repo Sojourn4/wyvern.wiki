@@ -1,4 +1,3 @@
-# Wyverns
 Wyverns are two-winged, two-legged dragons. Elixir-wise, these creatures are contained in the module `Wyvern.Wyvern`
 ```elixir
 %Wyvern.Wyvern{
