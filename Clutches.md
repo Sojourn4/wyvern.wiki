@@ -1,4 +1,3 @@
-# Clutch
 Clutches are collections of wyverns that were laid by a set of parents. It keeps the date for paired, laid, hatched, as well as father, mother.
 
 ```elixir
