@@ -7,7 +7,7 @@ defprotocol Genes do
 end
 ```
 ```elixir
-defmodule Genes do
+defmodule Gene do
   def new([a, b], [c, d]) do
       case Enum.random(1..4) do
         1 -> [a, c]
@@ -24,7 +24,7 @@ Each gene will have its own module, for example:
 defmodule Wyvern.Gene.Gender do
   defimpl Gene do
     def phenotype(gene) do
-      case gene do/fair destroy
+      case gene do
         [:x, :y] -> "male"
         [:x, :x] -> "female"
     end
