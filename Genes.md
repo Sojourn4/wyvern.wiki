@@ -1,6 +1,6 @@
 ```elixir
-defprotocol Genes do
-  @spec type(t) :: String.t()
+defmodule Genes do
+
   def phenotype(value) // one or two word description of result
   def new(value1, value2) // if you have two parents, use Wyvern.Gene.new(gene1, gene2)
   def new() // if it is wild caught, define your defaults. In the case of gender, it'll either be [:x, :y] or [:x, :x]
