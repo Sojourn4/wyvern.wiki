@@ -5,7 +5,8 @@ defprotocol Gene do
   def new(value1, value2) // if you have two parents, use Wyvern.Genes.new(gene1, gene2)
   def new() // if it is wild caught, define your defaults. In the case of gender, it'll either be [:x, :y] or [:x, :x]
 end
-
+```
+```elixir
 defmodule Genes do
   def new([a, b], [c, d]) do
       case Enum.random(1..4) do
