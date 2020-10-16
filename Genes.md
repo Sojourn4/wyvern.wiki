@@ -22,7 +22,7 @@ Each gene will have its own module, for example:
 
 ```elixir
 defmodule Wyvern.Gene.Gender do
-  defimpl Gene do
+  defimpl Genes do
     def phenotype(gene) do
       case gene do
         [:x, :y] -> "male"
