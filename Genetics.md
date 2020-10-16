@@ -34,3 +34,30 @@ Recessive traits must have both alleles in order to show the trait, such as the 
 [:x, :y] = male
 
 # Melanin
+## Alleles
+ - :a (recessive)
+ - :n (dominant)
+ - :h (recessive)
+
+## Phenotypes
+[:a, :a] = albino (lack of melanin)
+[:a, :n] = normal
+[:a, :h] = normal
+[:n, :n] = normal
+[:n, :h] = normal
+[:h, :h] = hypermelanistic (extra melanin)
+
+# Yellow
+## Alleles
+ - :a (recessive)
+ - :n (dominant)
+ - :h (recessive)
+
+## Phenotypes
+[:a, :a] = axanthic
+[:a, :n] = normal
+[:a, :h] = normal
+[:n, :n] = normal
+[:n, :h] = normal
+[:h, :h] = hyperxanthic (extra melanin)
+ 
