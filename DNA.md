@@ -20,12 +20,22 @@ defmodule Wyvern.Dna do
 ## Functions
 ### new/0
 #### Specs
-`new() :: list())`  
+`new() :: Dna())`  
 For each gene, make a new one, using its specific version of new
 
 ### new/2
 #### Specs
-`new(list(), list()) :: list())`  
+`new(Dna(), Dna()) :: Dna())`  
 For each gene, make a new one, using its specific version of new
 
-
+### phenotype/1
+#### Specs
+`phenotype(Dna()) :: string()`
+Given a DNA, return a nicely formatted sentence/phrase describing the Wyvern's visual appearance
+#### Examples
+```elixir
+iex(1)> Wyvern.Dna.phenotype(%Wyvern.Dna{gender: [:x, :x], melanin: [:a, :a]})
+"female albino"
+iex(2)> Wyvern.Dna.phenotype(%Wyvern.Dna{gender: [:x, :y], melanin: [:n, :n]})\
+"male normal"
+```
