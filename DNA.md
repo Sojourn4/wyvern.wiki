@@ -1,11 +1,6 @@
-Wyvern.Dna will contain the tools for interacting with a string of DNA as a whole, passing the actual gene manipulation to Wyvern.Gene
+Wyvern.Dna will contain the tools for interacting with a string of DNA as a whole, passing the actual gene manipulation to 
 
-```elixir
-%Wyvern.Dna{
-  gender: [_, _] // :x or :y
-  melanin: [_, _] // :h (hypomelanistic - extra melanin/black), :n (normal), :a (amelanistic, albino, lacking melanin/black)
-  yellow: [_, _] // :h, :n, :a
-  conda: [_, _] // :n, :c (conda)
-}
+Each tool will take a tuple containing one of each of the Gene types.
 
-#WIP
+{Wyvern.Genes.Gender, Wyvern.Genes.Melanin}
+
