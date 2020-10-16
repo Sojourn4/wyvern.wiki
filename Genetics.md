@@ -1,7 +1,6 @@
-# Genes
 There are going to be quite a few genes for these Wyverns. Below, they will be described in as much detail as possible. But first, lets explain how genes work in Wyvern.
 
-For simplicity's sake, all genes will use some variant of Mendalian genetics. Each gene will have two alleles, represented by atoms: `[:a, :b]`
+For simplicity's sake, all genes will use some variant of Mendalian genetics. Each gene will have two alleles, represented by atoms: `[:a, :b]` Also, order of alleles doesn't matter: `[:a, :b]` is the same as `[:b, :a]`
 
 Gene variants can be:
  - dominant
@@ -11,7 +10,7 @@ Gene variants can be:
 ### Dominant
 Dominant traits will be the most prominent, needing only one allele to show up. For example, the :y gene in gender:
 [:x, :x] = female
-[:x, :y] || [:y, :x] = male
+[:x, :y] = male
 
 ### Co-dominant
 Co-dominant traits "mix" with the normal type, such as the Anaconda (Conda) trait, which reduces or removes all pattern, depending on whether it is heterozygous or homozygous: (:n is normal, :c is conda)
@@ -24,3 +23,14 @@ Recessive traits must have both alleles in order to show the trait, such as the 
 [:n, :n] = normal
 [:a, :n] = normal
 [:a, :a] = Amelanistic
+
+# Gender
+## Alleles
+ - :x (recessive)
+ - :y (dominant)
+
+## Phenotypes
+[:x, :x] = female
+[:x, :y] = male
+
+# Melanin
